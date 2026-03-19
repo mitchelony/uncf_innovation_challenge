@@ -48,7 +48,7 @@
         --r-xl: 28px;
         --font-d: "Instrument Serif", Georgia, serif;
         --font-b: "Geist", -apple-system, BlinkMacSystemFont, sans-serif;
-        --nav-h: 58px;
+        --nav-h: 90px;
         --foot-h: 46px;
       }
       *,
@@ -88,16 +88,15 @@
         position: fixed;
         inset: 0 0 auto 0;
         z-index: 200;
-        height: var(--nav-h);
         background: rgba(255, 255, 255, 0.85);
         backdrop-filter: saturate(180%) blur(20px);
         -webkit-backdrop-filter: saturate(180%) blur(20px);
         border-bottom: 1px solid var(--border);
         display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding: 0 18px;
-        gap: 10px;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 18px 10px;
+        gap: 8px;
       }
       .nav-brand {
         display: flex;
@@ -133,14 +132,14 @@
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
-        flex: 1;
-        max-width: 580px;
+        width: 100%;
       }
       .nav-tabs::-webkit-scrollbar {
         display: none;
       }
       .nav-tab {
-        padding: 6px 12px;
+        flex: 1;
+        padding: 6px 10px;
         border-radius: 8px;
         border: none;
         background: none;
@@ -151,7 +150,7 @@
         cursor: pointer;
         transition: all 0.18s;
         white-space: nowrap;
-        flex-shrink: 0;
+        text-align: center;
       }
       .nav-tab:hover {
         background: rgba(0, 0, 0, 0.04);
